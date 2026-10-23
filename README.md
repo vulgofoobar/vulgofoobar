@@ -2,7 +2,7 @@
 
 I am Lucas, a Software Engineer with over 5 years of experience with a special focus on Ruby on Rails and SaaS products. I have worked in several industries, including fintech, insurance, and online subscription management platform. 
 
-The Ruby language and the Rails framework were technologies I chose after I started programming, and I'm still **excited** to work with them every day. ❤️
+The Ruby language is a technology I chose after I started programming and I'm still **excited** with it. ❤️
 
 I've been **learning in public** on <a href="https://vulgofoobar.tech/">my blog</a> and sharing my two cents on <a href="https://ruby.social/@jaggiesweekly">Mastodon</a>, <a href="https://bsky.app/profile/vulgofoobar.bsky.social‬">BlueSky</a> and <a href="https://www.linkedin.com/in/lsfernandes92">LinkedIn</a>. And guess what? I'm on <a href="https://codeberg.org/vulgofoobar">Codeberg</a> too!
 
